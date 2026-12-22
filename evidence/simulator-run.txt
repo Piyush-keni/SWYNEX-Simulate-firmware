@@ -1,0 +1,7 @@
+Author: Piyush Vilas Keni
+Intern ID: SWX-2026-007160
+
+Simulation complete: 24 records processed
+ABOVE_THRESHOLD: 13
+BELOW_THRESHOLD: 11
+Output: /home/bard/SWYNEX-Task-02-Simulate-Firmware/output/simulator-output.csv
